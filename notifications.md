@@ -1,1 +1,1 @@
-test
+Notifications is probably what you need, since running `argosnap` manually every now and then is not optimal.
