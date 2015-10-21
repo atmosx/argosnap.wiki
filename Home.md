@@ -1,3 +1,3 @@
 Welcome to the argosnap wiki!
 
-[Configure Notifications]
+* [Configure Notifications](https://github.com/atmosx/argosnap/wiki/notifications)
