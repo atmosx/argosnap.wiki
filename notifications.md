@@ -3,7 +3,9 @@ Notifications is probably what you need, since running `argosnap` manually every
 
 ## Email Notifications Setup
 
-By default `argosnap` will try to use your system's `sendmail`. If you choose to `smtp` as a delivery method, there are a couple of defaults to facilitate the guys who - *like me* - have their own mail server and self-signed SSL certificates by using [`ssl: true, openssl_verify_mode: 0`](https://github.com/atmosx/argosnap/blob/master/lib/argosnap/notifications/mailer.rb#L88). If you need to verify the SSL certificate of our SMTPd, then you need to edit the code. If that's too much of a problem for you, [open a ticket](https://github.com/atmosx/argosnap/issues).
+By default `argosnap` will try to use your system's `sendmail`. If you choose to `smtp` as a delivery method, you need to keep in mind that our SSL settings facilitate users who - *like me* - have their own mail server and self-signed SSL certificates. Argosnap has [`ssl: true, openssl_verify_mode: 0`](https://github.com/atmosx/argosnap/blob/master/lib/argosnap/notifications/mailer.rb#L88). 
+
+If you need to verify the SSL certificate of our SMTPd, then you need to edit the code. If that's too much of a problem for you, [open a ticket](https://github.com/atmosx/argosnap/issues).
 
 ## Pushover Notifications
 
