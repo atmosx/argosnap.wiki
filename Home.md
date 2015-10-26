@@ -1,4 +1,4 @@
-Argosnap will use any notification method that you have enabled. For example, if you choose to enable OSX and pushover notification, you will receive both.
+Argosnap is mainly a notification utility. The supported notifications methods are:
 
 * [Enable email notifications](https://github.com/atmosx/argosnap/wiki/Email-Notifications)
 * [Enable OSX notifications](https://github.com/atmosx/argosnap/wiki/OSX-Notifications)
