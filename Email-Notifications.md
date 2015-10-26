@@ -1,5 +1,16 @@
 ## Email Notifications
 
+### Install Gems
+
+To use email notifications install the `mail` gem:
+    
+    $ gem install mechanize mail argosnap
+
+If you want to receive HTML emails, install `haml` too:
+
+    $ gem install mechanize mail haml argosnap
+
+### Configure
 Enable email notifications by changing `notifications_email: false` to `notifications_email: true` in the `config.yml`.
 
 Most `smtp` settings are self explanatory:
