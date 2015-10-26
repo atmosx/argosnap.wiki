@@ -1,5 +1,3 @@
-## Email Notifications
-
 ### Install Gems
 
 To use email notifications install the `mail` gem:
