@@ -1,1 +1,1 @@
-Panagiotis Atmatzidis &copy; 2015 all rights reserved
+Argosnap - Panagiotis (atmosx) Atmatzidis
