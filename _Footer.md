@@ -1,1 +1,1 @@
-Panagiotis Atmatzidis &c 2015 all rights reserved
+Panagiotis Atmatzidis &copy; 2015 all rights reserved
